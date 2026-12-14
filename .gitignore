@@ -1,0 +1,30 @@
+# Dependencies & Build Outputs
+/node_modules/
+/dist/
+/dist-ssr/
+/.vite/
+
+# Logs
+/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment & Local Files
+.env
+.env.*
+!.env.example
+*.local
+.DS_Store
+Thumbs.db
+
+# Raw Archive Folders at Repo Root (runtime web assets are served from /public/)
+/Certificate/
+/CV/
+/Experience/
+/Profile/
+/Projects/
+/Publication/
+/smart parking/
